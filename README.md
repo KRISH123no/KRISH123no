@@ -25,6 +25,17 @@ the test rig: a simulated network that drops packets, splits the cluster and kil
 with a checker that re-verifies Raft's safety guarantees after every tick. 500 seeded runs, no
 violations. One test deliberately breaks the implementation to prove the checker can actually fail.
 
+**[airlock](https://github.com/KRISH123no/airlock)** — a gateway that makes LLM traffic survivable
+
+Every request from an app to a model passes through it: retries scoped to failures that can
+actually succeed, an ordered fallback chain across providers, a circuit breaker per provider,
+per-key spending limits enforced *before* the call, exact and semantic caching, reversible PII
+redaction, prompt-injection screening, JSON Schema repair, and a trace of every attempt. Ships an
+OpenAI-shaped API and a live dashboard. 146 tests, all offline — the network is a constructor
+argument, so a provider can be scripted to fail twice and then recover.
+
+---
+
 ---
 
 Everything above is written from scratch with no runtime dependencies, tested, and green in CI
