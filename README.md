@@ -36,7 +36,5 @@ argument, so a provider can be scripted to fail twice and then recover.
 
 ---
 
----
-
-Everything above is written from scratch with no runtime dependencies, tested, and green in CI
+Everything above is written from scratch with no runtime dependencies (airlock uses FastAPI only for its optional server), tested, and green in CI
 across three language versions and two operating systems.
