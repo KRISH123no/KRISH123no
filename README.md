@@ -34,6 +34,16 @@ redaction, prompt-injection screening, JSON Schema repair, and a trace of every 
 OpenAI-shaped API and a live dashboard. 146 tests, all offline — the network is a constructor
 argument, so a provider can be scripted to fail twice and then recover.
 
+**[gameboy](https://github.com/KRISH123no/gameboy)** — a Game Boy, in Python, from nothing
+
+The Sharp LR35902 with all 512 opcodes, decoded from the instruction set's bit layout rather than a
+512-entry table. Cycles are charged where they are spent, which is what the scanline graphics chip
+runs on. Cartridge bank switching, a disassembler and a stepping debugger. Ships a demo cartridge
+assembled in the repository — the emulated CPU copies its own tiles into video memory and animates
+a sprite. 555 tests, no downloaded test ROMs, and it runs slightly faster than the real hardware.
+
+---
+
 ---
 
 Everything above is written from scratch with no runtime dependencies (airlock uses FastAPI only for its optional server), tested, and green in CI
